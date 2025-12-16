@@ -1,0 +1,2 @@
+agent-framework==1.0.0b251211
+python-dotenv==1.2.1

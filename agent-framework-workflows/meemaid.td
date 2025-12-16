@@ -1,0 +1,11 @@
+ upper_case_executor["upper_case_executor (Start)"];
+  reverse_text_executor["reverse_text_executor"];
+  create_person_executor["create_person_executor"];
+  create_salary_executor["create_salary_executor"];
+  create_manager_executor["create_manager_executor"];
+  create_employee_executor["create_employee_executor"];
+  upper_case_executor --> reverse_text_executor;
+  reverse_text_executor --> create_person_executor;
+  create_person_executor --> create_salary_executor;
+  create_salary_executor -. conditional .-> create_manager_executor;
+  create_salary_executor -. conditional .-> create_employee_executor;
